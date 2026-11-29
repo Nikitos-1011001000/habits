@@ -3,10 +3,10 @@ name: CI/CD
 on:
   push:
     branches:
-      - develop
+      - hometask
   pull_request:
     branches:
-      - develop
+      - hometask
 
 jobs:
   test:
