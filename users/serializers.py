@@ -17,7 +17,14 @@ class UserRegisterSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = User
-        fields = ("id", "username", "email", "password", "password2", "telegram_chat_id")
+        fields = (
+            "id",
+            "username",
+            "email",
+            "password",
+            "password2",
+            "telegram_chat_id",
+        )
 
     def validate(self, attrs):
         if attrs["password"] != attrs["password2"]:
