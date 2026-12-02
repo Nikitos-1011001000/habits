@@ -44,11 +44,11 @@ jobs:
       DEBUG: "1"
       SECRET_KEY: test-secret-key
       ALLOWED_HOSTS: localhost,127.0.0.1
-      POSTGRES_DB: coursework_test
-      POSTGRES_USER: coursework_user
-      POSTGRES_PASSWORD: coursework_password
-      POSTGRES_HOST: localhost
-      POSTGRES_PORT: "5432"
+      DB_NAME: coursework_test
+      DB_USER: coursework_user
+      DB_PASSWORD: coursework_password
+      DB_HOST: localhost
+      DB_PORT: "5432"
       REDIS_URL: redis://localhost:6379/0
       CELERY_BROKER_URL: redis://localhost:6379/0
       CELERY_RESULT_BACKEND: redis://localhost:6379/0
