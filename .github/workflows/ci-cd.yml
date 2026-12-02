@@ -4,9 +4,11 @@ on:
   push:
     branches:
       - hometask
+      - develop
   pull_request:
     branches:
       - hometask
+      - develop
 
 jobs:
   test:
