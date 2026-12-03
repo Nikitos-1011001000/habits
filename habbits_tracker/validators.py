@@ -43,6 +43,4 @@ def validate_related_habit(data):
     related_habit = data.get("related_habit")
 
     if related_habit and not related_habit.is_pleasant:
-        raise ValidationError(
-            "Связанной может быть только приятная привычка."
-        )
+        raise ValidationError("Связанной может быть только приятная привычка.")

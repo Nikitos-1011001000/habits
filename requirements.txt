@@ -11,3 +11,5 @@ requests
 python-dotenv
 coverage
 flake8
+packaging
+gunicorn==23.0.0
