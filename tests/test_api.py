@@ -4,7 +4,6 @@ from rest_framework.test import APITestCase
 
 from users.models import User
 
-
 class HabitAPITests(APITestCase):
     def setUp(self):
         self.user = User.objects.create_user(
